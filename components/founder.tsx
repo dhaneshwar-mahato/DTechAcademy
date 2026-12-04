@@ -14,7 +14,7 @@ import {
 
 export function Founder() {
   return (
-    <section className="py-20 lg:py-28 bg-secondary/30 overflow-hidden">
+    <section id="founder" className="py-20 lg:py-28 bg-secondary/30 overflow-hidden">
 
       <div className="container mx-auto px-4 lg:px-8">
 
