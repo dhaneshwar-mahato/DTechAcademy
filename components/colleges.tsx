@@ -53,7 +53,7 @@ const colleges: College[] = [
     logo: "/colleges/gp-kharsawan.png",
   },
 
-    {
+  {
     id: 1,
     name: "Netaji Subhash University",
     location: "Jamshedpur, Jharkhand",

@@ -90,18 +90,18 @@ const performers: Performer[] = [
     feedback:
       "DTechAcademy is a great place to learn and enhance your skills. The teaching methods are effective, the environment is supportive, and the overall learning experience is very good. I'm happy to be a part of DTechAcademy!",
   },
-  // {
-  //   id: 5,
-  //   name: "Student Name 05",
-  //   college: "College Name",
-  //   branch: "Computer Science Engineering",
-  //   course: "Python Programming",
-  //   achievement: "Best Project",
-  //   batch: "Summer Internship 2026",
-  //   photo: "/performers/student-05.jpg",
-  //   feedback:
-  //     "I improved my programming fundamentals through practical exercises and project work.",
-  // },
+  {
+    id: 5,
+    name: "Manorama Tirkey",
+    college: "Chandil Polytechnic, Chandil",
+    branch: "Civil Engineering",
+    course: "AutoCAD",
+    achievement: "Top Performer",
+    batch: "Summer Internship 2026",
+    photo: "/performers/student-05.jpg",
+    feedback:
+      "I had a great experience during my AutoCAD iternship. I learned how to create accurate 2D drawings. My mentors are very helpful.",
+  },
   // {
   //   id: 6,
   //   name: "Student Name 06",
