@@ -43,7 +43,7 @@ const filters = [
 const performers: Performer[] = [
   {
     id: 1,
-    name: "Suraj Kumar Vihswakarma",
+    name: "Suraj Kumar Vishwakarma",
     college: "Chandil Polytechnic, Chandil",
     branch: "Computer Science Engineering",
     course: "Full Stack Development",
