@@ -1254,14 +1254,25 @@
     },
 
     {
-        "name": "Dhaneshwar Mahato",
+        "name": "AVINASH KUMAR SHARMA",
         "course": "Full Stack Developement",
         "certificateNo": "DTA-2026-0115",
-        "startDate": "01 June 2026",
-        "endDate": "15 July 2026",
-        "issueDate": "20 July 2026",
-        "grade": "A+",
-        "projectName": "University Management System"
+        "startDate": "01 May 2026",
+        "endDate": "31 July 2026",
+        "issueDate": "02 August 2026",
+        "grade": "A",
+        "projectName": "Sellora AI"
+    },
+
+    {
+        "name": "PRAJWAL",
+        "course": "Full Stack Developement",
+        "certificateNo": "DTA-2026-0116",
+        "startDate": "01 May 2026",
+        "endDate": "31 July 2026",
+        "issueDate": "02 August 2026",
+        "grade": "A",
+        "projectName": "Sellora AI"
     }
 
 ]
